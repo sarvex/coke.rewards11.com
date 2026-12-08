@@ -25,7 +25,7 @@
     "@builder.io/qwik": "1.19.1",
     "@builder.io/qwik-city": "1.17.0",
     "@divriots/jampack": "0.34.0",
-    "@fontsource/inter": "5.2.8",
+    "@fontsource/inter": "5.3.1",
     "@tailwindcss/typography": "0.5.19",
     "@types/eslint": "9.6.1",
     "@types/markdown-it": "14.1.2",
